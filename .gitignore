@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Assessment dataset (keep private)
+aegis-dataset/
+
+# Original assessment documents
+evaluation-questions.pdf
+task-description.pdf
+
+# Generated files (review before public upload)
+outputs/
+
+evaluation/benchmark.json
+
+# Private assessment reports
+reports/
+
+# Local debugging utilities
+src/debug_config.py
+
+src/audit_facts.py
+
+src/audit_structured_facts.py
